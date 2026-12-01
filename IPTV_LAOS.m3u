@@ -224,7 +224,7 @@ http://103.253.74.210:7070/stream/61/index.m3u8
 http://103.253.74.210:7070/stream/66/index.m3u8
 #EXTINF:-1 tvg-logo="https://cms.dmpcdn.com/livetv/2024/01/16/cf4a2b50-b44d-11ee-aa7d-afe908f95743_webp_original.webp",True Sports 5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36
-http://103.253.74.210:7070/stream/60/index.m3u8
+https://vtv-live-push-token.akamaized.net/hls/live/2125536/vtv6tt/vtv6tt-480p/hdntl=exp=1796210393~acl=%2f*~data=hdntl~hmac=de8c569e5c12e941deb24c874b0c884c8e751bdd27b18db416fc7c90f6647e3d/chunklist.m3u8
 #EXTINF:-1 tvg-logo="https://cms.dmpcdn.com/livetv/2024/01/16/cff0f2a0-b44d-11ee-9687-e7ccd66e1ea3_webp_original.webp",True Sports 7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36
 https://ctrl.laotv.la/tokenlive/THD7/index.m3u8?va=4926711527&token=90e59dca69a73a6627fa
