@@ -58,10 +58,10 @@ https://ctrl.laotv.la/tokenlive/Thai3/index.m3u8?va=4926710395&token=27cc4555014
 https://ctrl.laotv.la/tokenlive/AMARINTVHD/index.m3u8?va=4926708835&token=8c3bc8d3f433eccc6ee9
 #EXTINF:-1 tvg-logo="https://ais-s.ais-vidnt.com/ais/play/origin/LIVE//channelicon/0018.png",CH7 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36
-https://live-us1.thaimomo.com/live-as/ch7hd-2/playlist.m3u8
+https://ctrl.laotv.la/tokenlive/Thai7/index.m3u8?va=4926710978&token=d4f4d56ca34c7ca02ae1
 #EXTINF:-1 tvg-logo="https://ais-s.ais-vidnt.com/ais/play/origin/LIVE/channelicon/R_0022.png",PPTV HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36
-https://live-us1.thaimomo.com/live-as/chpptv-2/playlist.m3u8
+https://ctrl.laotv.la/tokenlive/PPTVHD/index.m3u8?va=4938825236&token=9de037ce952f31fa07f3
 #EXTINF:-1 tvg-logo="https://img.monomax.me/9ahQXPNNQxosilSBzpPyZRzSQ6M=/www.monomax.me/assets/monomax/images/logo2025/monomax-logo-white-h-sd.png", mono max 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36
 https://dethich.pw/vtv1/index.m3u8
@@ -212,13 +212,13 @@ https://dookeela4.live/live-tv/bein3
 
 #EXTINF:-1 tvg-logo="https://cms.dmpcdn.com/livetv/2024/01/16/cdd42d20-b44d-11ee-9687-e7ccd66e1ea3_webp_original.webp",True Sports 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36
-http://103.253.74.210:7070/stream/59/index.m3u8
+https://ctrl.laotv.la/tokenlive/TrueSport6/index.m3u8?va=1796201971&token=30c3be7c1542fa80f29b
 #EXTINF:-1 tvg-logo="https://cms.dmpcdn.com/livetv/2024/01/16/ce5c21d0-b44d-11ee-aa7d-afe908f95743_webp_original.webp",True Sports 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36
-http://103.253.74.210:7070/stream/54/index.m3u8
+https://ctrl.laotv.la/tokenlive/TrueSport2/index.m3u8?va=1796202198&token=8600ddf8b6b74eb88e40
 #EXTINF:-1 tvg-logo="https://cms.dmpcdn.com/livetv/2024/01/16/ce9707f0-b44d-11ee-8e80-c3f417d0d932_webp_original.webp",True Sports 3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36
-http://103.253.74.210:7070/stream/61/index.m3u8
+https://ctrl.laotv.la/tokenlive/TrueSport3/index.m3u8?va=4926709345&token=bfd6f73a6a36d798f961
 #EXTINF:-1 tvg-logo="https://cms.dmpcdn.com/livetv/2024/01/16/cf36f170-b44d-11ee-b20d-816339e67c2d_webp_original.webp",True Sports 4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36
 http://103.253.74.210:7070/stream/66/index.m3u8
